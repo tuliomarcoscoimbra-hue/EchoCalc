@@ -1,4 +1,4 @@
-EchoCalc beta 0.23 — protótipo não validado clinicamente. Hospede todos os arquivos juntos em HTTPS (ex.: GitHub Pages). No Safari, abra a URL, Compartilhar > Adicionar à Tela de Início. Teste em modo avião. Sem envio de dados; favoritos locais. Tabelas da planilha, fórmulas empíricas e classificações ainda não migradas integralmente. Fórmulas usam diâmetros em cm salvo indicação. Revisão clínica e testes em iPhone pendentes. 
+EchoCalc beta 0.24 — protótipo não validado clinicamente. Hospede todos os arquivos juntos em HTTPS (ex.: GitHub Pages). No Safari, abra a URL, Compartilhar > Adicionar à Tela de Início. Teste em modo avião. Sem envio de dados; favoritos locais. Tabelas da planilha, fórmulas empíricas e classificações ainda não migradas integralmente. Fórmulas usam diâmetros em cm salvo indicação. Revisão clínica e testes em iPhone pendentes. 
 
 Beta 0.12: Referências da prótese aórtica agora incluem área efetiva por modelo e tamanho das próteses cirúrgicas (ASE 2024, Tabela A4). Não altera cálculo ou classificação.
 
@@ -20,4 +20,6 @@ Beta 0.20: cinco PDFs locais. Envie também a pasta referencias inteira, mantend
 
 Beta 0.22: tabela de função do VD conforme ASE 2025, Tabela 1; classificação existente confirmada nos limites e decimais.
 
-Beta 0.23: títulos de referências padronizados; links duplicados removidos.
+Beta 0.24: títulos de referências padronizados; links duplicados removidos.
+
+Beta 0.24: orientacao anatomica do mapa polar corrigida.
