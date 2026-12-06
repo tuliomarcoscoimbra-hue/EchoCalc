@@ -1,5 +1,21 @@
-EchoCalc beta 0.13 — protótipo não validado clinicamente. Hospede todos os arquivos juntos em HTTPS (ex.: GitHub Pages). No Safari, abra a URL, Compartilhar > Adicionar à Tela de Início. Teste em modo avião. Sem envio de dados; favoritos locais. Tabelas da planilha, fórmulas empíricas e classificações ainda não migradas integralmente. Fórmulas usam diâmetros em cm salvo indicação. Revisão clínica e testes em iPhone pendentes. 
+EchoCalc beta 0.22 — protótipo não validado clinicamente. Hospede todos os arquivos juntos em HTTPS (ex.: GitHub Pages). No Safari, abra a URL, Compartilhar > Adicionar à Tela de Início. Teste em modo avião. Sem envio de dados; favoritos locais. Tabelas da planilha, fórmulas empíricas e classificações ainda não migradas integralmente. Fórmulas usam diâmetros em cm salvo indicação. Revisão clínica e testes em iPhone pendentes. 
 
 Beta 0.12: Referências da prótese aórtica agora incluem área efetiva por modelo e tamanho das próteses cirúrgicas (ASE 2024, Tabela A4). Não altera cálculo ou classificação.
 
 Beta 0.13: Botão de sol/lua no topo para alternar o tema. Na primeira abertura, o tema acompanha o sistema. A escolha manual fica salva neste navegador e é mantida ao usar Novo paciente.
+
+Beta 0.14: mapa polar interativo de 16 segmentos, WMSI e FEVE estimada por regressão de Lebeau (2003).
+
+Beta 0.15: mapa polar de 17 segmentos, incluindo ponta do VE. FEVE estimada usa apenas os 16 segmentos originais da regressão.
+
+Beta 0.16: FEVE estimada = 93 − 26 × WMSI de 17 segmentos, incluindo a ponta. Extrapolação da equação original de 16 segmentos; exige avaliação completa e resultado fisiológico.
+
+Beta 0.17: tabelas DIC 7 e 8, ASE aórtica preservada, links oficiais dos PDFs (internet).
+
+Beta 0.18: links DOI das diretrizes de câmaras, coração direito e diástole. Acesso online; sem alteração de fórmulas.
+
+Beta 0.19: link direto ao PDF ASE 2024 em todas as calculadoras de próteses aórtica e mitral. Acesso online; sem alteração de fórmulas.
+
+Beta 0.20: cinco PDFs locais. Envie também a pasta referencias inteira, mantendo os nomes. Aguarde a instalação do cache com internet antes de testar offline.
+
+Beta 0.22: tabela de função do VD conforme ASE 2025, Tabela 1; classificação existente confirmada nos limites e decimais.
