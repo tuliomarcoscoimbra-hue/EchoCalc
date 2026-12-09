@@ -1,0 +1,27 @@
+ECHOCALC — BETA 0.26 | RELATÓRIO DE ALTERAÇÕES
+Base: EchoCalc-beta-0.25.zip, revisada em 09/12/2026.
+Escopo: valvas tricúspide e pulmonar, nativas e protéticas. Aórtica e mitral preservadas por solicitação do autor.
+
+1. ESTENOSE TRICÚSPIDE (EAE/ASE 2009, tabela 10, p. 19)
+Substituída a gradação antiga pela identificação de critérios de estenose hemodinamicamente significativa: gradiente médio ≥5 mmHg, VTI >60 cm, PHT ≥190 ms e área por continuidade ≤1 cm². Removido o limiar de gradiente ≥7 como categoria independente de importante. AD aumentado pelo menos moderadamente e VCI dilatada como apoio. Incluída área por continuidade = VS/VTI de influxo. Área estimada por PHT = 190/PHT mantida, sem classificação automática pela área PHT; a diretriz menciona constantes alternativas e limitações. Avaliar anatomia, FC, respiração e regurgitação associada.
+
+2. INSUFICIÊNCIA TRICÚSPIDE (ASE 2017, tabela 14, p. 350)
+VC: <0,30; 0,30–<0,70; ≥0,70 cm. Corrigidos limiares e unidade de EROA para cm². EROA <0,20; 0,20–<0,40; ≥0,40 cm²; VR <30; 30–<45; ≥45 mL; critérios originais do cálculo PISA preservados. PISA com raio/aliasing/velocidade/VTI; validação adicional dos denominadores. Raio isolado somente a Nyquist 28 cm/s (≤0,5; 0,6–0,9; >0,9 cm; lacuna 0,5–0,6 sem classificação). Onda E >1 m/s, área do jato >10 cm², fluxo hepático, morfologia, convergência e repercussão de câmaras como achados de apoio. Removidos limiares de área do jato discreta/moderada não definidos na tabela e relação área jato/AD não presente na tabela 14. A avaliação integrada prevalece.
+
+3. ESTENOSE PULMONAR (EAE/ASE 2009, tabela 11, p. 20)
+Velocidade <3, 3–4, >4 m/s; gradiente <36, 36–64, >64 mmHg. Corrigida descontinuidade entre 64 e 65 mmHg e classificação de ambas as medidas. A graduação só se aplica se a estenose foi confirmada; não há limiar de normalidade na tabela 11. Mantida equação de Bernoulli simplificada (4v²).
+
+4. INSUFICIÊNCIA PULMONAR (ASE 2017, tabela 16, p. 358)
+Acrescentados relação largura jato/anel >70%, PHT <100 ms, desaceleração <260 ms, índice de IP <0,77 (não discrimina moderada/importante), reversão diastólica em AP e repercussão de VD. FR por RMC <20%, 20–40%, >40%, explicitamente separada de Doppler. Nenhum diagnóstico automático integrado. Jato fino <10 mm refere-se ao comprimento, não à largura, na descrição da tabela 16.
+
+5. PRÓTESE TRICÚSPIDE (EACVI/DIC 2018, tabelas 17 e 18)
+Obstrução: normal/possível obstrução nos limiares PHT ≥130 ms, DVI ≥2 (VTI transprotético/VTI VSVE), velocidade ≥1,9 m/s, gradiente médio ≥6 mmHg. Regurgitação: critérios qualitativos e semiquantitativos, VC >7 mm como achado de apoio para importante conforme tabela 18; o texto usa ≥7 mm, logo 7 mm exatos ficam sem graduação automática. VC abaixo desse limite não distingue discreta de moderada. Não se extrapolam cortes de EROA, VR ou FR da valva nativa.
+
+6. PRÓTESE PULMONAR (EACVI/DIC 2018, tabelas 19 e 20)
+Obstrução: normal/possível obstrução. PHT ≥230 ms; bioprótese velocidade ≥3,2 m/s ou gradiente médio ≥20 mmHg; homoenxerto velocidade ≥2,5 m/s ou gradiente médio ≥15 mmHg. Seleção por preenchimento do bloco correspondente. Regurgitação: PHT <100 ms como apoio; largura do jato/VSVD >50–65% descrita como faixa na tabela, sem impor limiar único; reversão diastólica presente tanto em moderada como em importante. Quantificação não definida. Nenhuma gradação artificial.
+
+7. INTERFACE E REFERÊNCIAS
+Ordem: valva aórtica, prótese aórtica, valva mitral, prótese mitral, valva tricúspide, valva pulmonar. Próteses direitas aninhadas nas respectivas valvas, quatro calculadoras novas. Mantidos índices numéricos das calculadoras antigas para favoritos. Nove PDFs originais: cinco anteriores mais quatro novos. Referências por seção. Leitor interno por páginas JPG de 1500 px no maior eixo (391 páginas), com voltar fixo, número de página, anterior/próxima, zoom e opção de acesso ao original. Sem dependência externa. Cache beta-026 inclui PDFs e páginas. O leitor rasterizado não oferece pesquisa/seleção de texto; essas opções dependem do leitor de PDF original. Aumenta o tamanho do pacote e do cache.
+
+8. TESTES E LIMITAÇÕES
+105 testes de fronteiras das classificações direitas passaram. Comparação de regressão das classificações esquerdas (8 categorias × 12 nomes de parâmetros × 34 valores) sem divergência. 31 dos 35 objetos de cálculo antigos são idênticos, as quatro alterações são as valvas direitas nativas; oito tabelas esquerdas originais mantidas. Testes de renderização das telas, menu, preenchimento, classificação, favoritos, controle de páginas/zoom/retorno com preservação de campos passaram no Chromium com HTML inserido diretamente e viewport móvel. 405 caminhos do manifesto de cache conferidos. O ambiente bloqueou navegação HTTP local e file://, de modo que não foi possível testar carregamento real das imagens via HTTP, ativação do service worker, migração online/offline e cache em navegador. Testar em HTTPS real e Safari/iPhone antes de uso clínico. A ASE 2024 permanece disponível como referência; as novas tabelas protéticas seguem especificamente DIC 2018 conforme escolha do autor, não uma fusão de diretrizes. Não é validação clínica independente. Verificar direitos de redistribuição dos PDFs antes de disponibilização em repositório público.
