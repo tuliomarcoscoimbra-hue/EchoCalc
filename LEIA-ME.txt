@@ -1,4 +1,4 @@
-EchoCalc beta 0.26 — protótipo não validado clinicamente. Hospede todos os arquivos juntos em HTTPS (ex.: GitHub Pages). No Safari, abra a URL, Compartilhar > Adicionar à Tela de Início. Teste em modo avião. Sem envio de dados; favoritos locais. Tabelas da planilha, fórmulas empíricas e classificações ainda não migradas integralmente. Fórmulas usam diâmetros em cm salvo indicação. Revisão clínica e testes em iPhone pendentes. 
+EchoCalc beta 0.27 — protótipo não validado clinicamente. Hospede todos os arquivos juntos em HTTPS (ex.: GitHub Pages). No Safari, abra a URL, Compartilhar > Adicionar à Tela de Início. Teste em modo avião. Sem envio de dados; favoritos locais. Tabelas da planilha, fórmulas empíricas e classificações ainda não migradas integralmente. Fórmulas usam diâmetros em cm salvo indicação. Revisão clínica e testes em iPhone pendentes. 
 
 Beta 0.12: Referências da prótese aórtica agora incluem área efetiva por modelo e tamanho das próteses cirúrgicas (ASE 2024, Tabela A4). Não altera cálculo ou classificação.
 
@@ -27,3 +27,5 @@ Beta 0.24: orientacao anatomica do mapa polar corrigida.
 Beta 0.25: aviso de atualização quando a nova versão estiver instalada e aguardando ativação; opção Atualizar agora (reinicia e limpa dados do paciente) ou Mais tarde; histórico de versões. A primeira migração de 0.24 pode exigir fechar e reabrir o app, pois a versão antiga não contém o aviso. Teste em iPhone pendente.
 
 Beta 0.26: revisão limitada às valvas direitas; EAE/ASE 2009 (Tabelas 10–11), ASE 2017 (Tabelas 14 e 16), EACVI/DIC 2018 (Tabelas 17–20). Critérios aórticos e mitrais preservados. Quatro PDFs adicionais. Leitor interno por páginas rasterizadas com Voltar e zoom; os PDFs originais continuam disponíveis. Envie as pastas paginas e referencias INTEIRAS, mantendo estrutura. O cache instala PDFs e imagens de página; primeira instalação exige espaço e internet. Teste em modo avião após atualização. Ver RELATORIO-0.26.txt. Não validado clinicamente. Não redistribuir artigos publicamente sem verificar direitos.
+
+Beta 0.27: VSVE predita (cm) = (5,7 × ASC + 12,1)/10, ± 0,20 cm, exibida abaixo do campo de diâmetro da VSVE quando peso e altura válidos. Estimativa auxiliar, não preenche o campo nem altera cálculos.
