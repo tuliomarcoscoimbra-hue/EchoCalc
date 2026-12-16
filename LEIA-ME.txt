@@ -29,3 +29,5 @@ Beta 0.25: aviso de atualização quando a nova versão estiver instalada e agua
 Beta 0.26: revisão limitada às valvas direitas; EAE/ASE 2009 (Tabelas 10–11), ASE 2017 (Tabelas 14 e 16), EACVI/DIC 2018 (Tabelas 17–20). Critérios aórticos e mitrais preservados. Quatro PDFs adicionais. Leitor interno por páginas rasterizadas com Voltar e zoom; os PDFs originais continuam disponíveis. Envie as pastas paginas e referencias INTEIRAS, mantendo estrutura. O cache instala PDFs e imagens de página; primeira instalação exige espaço e internet. Teste em modo avião após atualização. Ver RELATORIO-0.26.txt. Não validado clinicamente. Não redistribuir artigos publicamente sem verificar direitos.
 
 Beta 0.27: VSVE predita (cm) = (5,7 × ASC + 12,1)/10, ± 0,20 cm, exibida abaixo do campo de diâmetro da VSVE quando peso e altura válidos. Estimativa auxiliar, não preenche o campo nem altera cálculos.
+
+Beta 0.28: Raiz Ao/SC e Ao Asc/SC abaixo das medidas correspondentes; limites masculinos 21 e 19 mm/m², femininos 22 e 22 mm/m², conforme critérios solicitados. Índices auxiliares não incluídos na cópia de medidas.
