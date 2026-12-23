@@ -1,4 +1,4 @@
-EchoCalc beta 0.27 — protótipo não validado clinicamente. Hospede todos os arquivos juntos em HTTPS (ex.: GitHub Pages). No Safari, abra a URL, Compartilhar > Adicionar à Tela de Início. Teste em modo avião. Sem envio de dados; favoritos locais. Tabelas da planilha, fórmulas empíricas e classificações ainda não migradas integralmente. Fórmulas usam diâmetros em cm salvo indicação. Revisão clínica e testes em iPhone pendentes. 
+EchoCalc beta 0.29 — protótipo não validado clinicamente. Hospede todos os arquivos juntos em HTTPS (ex.: GitHub Pages). No Safari, abra a URL, Compartilhar > Adicionar à Tela de Início. Teste em modo avião. Sem envio de dados; favoritos locais. Tabelas da planilha, fórmulas empíricas e classificações ainda não migradas integralmente. Fórmulas usam diâmetros em cm salvo indicação. Revisão clínica e testes em iPhone pendentes. 
 
 Beta 0.12: Referências da prótese aórtica agora incluem área efetiva por modelo e tamanho das próteses cirúrgicas (ASE 2024, Tabela A4). Não altera cálculo ou classificação.
 
@@ -31,3 +31,6 @@ Beta 0.26: revisão limitada às valvas direitas; EAE/ASE 2009 (Tabelas 10–11)
 Beta 0.27: VSVE predita (cm) = (5,7 × ASC + 12,1)/10, ± 0,20 cm, exibida abaixo do campo de diâmetro da VSVE quando peso e altura válidos. Estimativa auxiliar, não preenche o campo nem altera cálculos.
 
 Beta 0.28: Raiz Ao/SC e Ao Asc/SC abaixo das medidas correspondentes; limites masculinos 21 e 19 mm/m², femininos 22 e 22 mm/m², conforme critérios solicitados. Índices auxiliares não incluídos na cópia de medidas.
+
+
+Beta 0.29: WMSI inicia com os 17 segmentos em normocinesia (pré-preenchimento para revisão), WMSI 1,00 e FEVE estimada 67,0% pela equação já existente. Botão único Restaurar todos para normal. Não avaliado permanece disponível na paleta e na seleção individual. Quando há segmentos não avaliados, WMSI considera apenas os classificados e FEVE estimada fica indisponível. Ao retornar à aba, as seleções do paciente atual permanecem; Novo paciente reinicia. Cache atualizado para beta 0.29. Nenhum critério clínico ou fórmula alterado.
